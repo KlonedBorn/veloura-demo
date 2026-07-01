@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Veloura Collection, Antigua</title>
+    <meta name="description" content="Review the items in your Veloura Collection cart before choosing pickup at Heritage Quay or delivery.">
+    <meta name="robots" content="noindex">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Banner -->
+    <header class="site-header">
+        <div class="announcement-bar">
+            <span>📍 Visit us at Heritage Quay, St. John's, Antigua | Open Mon - Sat, 9 AM - 6 PM</span>
+        </div>
+        <nav class="nav-container">
+            <a href="welcome.html" class="logo">VELOURA<span>COLLECTION</span></a>
+            <ul class="nav-links">
+                <li><a href="welcome.html">Home</a></li>
+                <li><a href="browse.html">Browse Collection</a></li>
+                <li><a href="exclusives.html">In-Store Exclusives</a></li>
+                <li><a href="contact.html">Boutique Location</a></li>
+            </ul>
+            <div style="display:flex; align-items:center;">
+                <a href="cart.html" class="nav-icon-link" aria-label="View cart">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" onclick="alert('Menu toggled (Demo only). Use navigation links above!')">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <div class="container" style="padding-top: 48px; padding-bottom: 12px;">
+        <h1 style="font-size: 36px; margin-bottom: 8px;">Your Cart</h1>
+        <p style="color: var(--text-muted); font-size: 15px;">Review your items, then continue to checkout to choose pickup or delivery.</p>
+    </div>
+
+    <main class="container section-padding" style="padding-top: 24px;">
+
+        <!-- Empty State -->
+        <div id="cartEmpty" class="cart-empty-state" style="display:none;">
+            <i class="bi bi-bag-x"></i>
+            <p style="margin-bottom: 20px;">Your cart is empty.</p>
+            <a href="browse.html" class="btn btn-primary">Browse the Collection</a>
+        </div>
+
+        <div class="cart-page-grid">
+            <div class="cart-items-col">
+                <div id="cartItems" style="display:flex; flex-direction:column;"></div>
+            </div>
+
+            <div class="cart-summary-col">
+                <div id="cartSummary" class="cart-summary-box">
+                    <h3 style="font-size: 16px; margin-bottom: 18px;">Order Summary</h3>
+                    <div class="cart-summary-row">
+                        <span>Subtotal</span>
+                        <span id="cartSubtotal">$0 USD</span>
+                    </div>
+                    <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 16px;">Delivery fee (if applicable) is calculated at checkout.</p>
+                    <a href="checkout.html" class="btn btn-primary" style="width:100%; text-align:center; display:block;">Proceed to Checkout</a>
+                    <a href="browse.html" style="display:block; text-align:center; font-size: 13px; margin-top: 14px; color: var(--text-muted);">Continue Browsing</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>VELOURA</h3>
+                <p>Curating exceptional style in the heart of Antigua.</p>
+                <p><strong>Heritage Quay, St. John's, Antigua</strong></p>
+                <p>📞 Phone/WhatsApp: +1 (268) 773-9972</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="welcome.html">Home</a></li>
+                    <li><a href="browse.html">Browse Catalog</a></li>
+                    <li><a href="exclusives.html">In-Store Events</a></li>
+                    <li><a href="contact.html">Store Location</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Veloura Collection. All Rights Reserved. Designed to elevate local retail in Antigua & Barbuda.</p>
+        </div>
+    </footer>
+
+    <script src="../script/main.js"></script>
+</body>
+</html>

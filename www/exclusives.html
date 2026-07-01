@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In-Store Exclusives & The Velvet Club | Veloura Collection, Antigua</title>
+    <!-- Localized Meta Tags for Antigua & Barbuda local search engine traffic -->
+    <meta name="description" content="Discover in-store exclusive handbag arrivals and VIP shopping events at Veloura Collection, Heritage Quay. Join The Velvet Club for early access.">
+    <meta name="keywords" content="Antigua boutique events, St John's designer handbag arrivals, Heritage Quay VIP shopping, boutique specials Antigua">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Banner -->
+    <header class="site-header">
+        <div class="announcement-bar">
+            <span>📍 Visit us at Heritage Quay, St. John's, Antigua | Open Mon - Sat, 9 AM - 6 PM</span>
+        </div>
+        <nav class="nav-container">
+            <a href="welcome.html" class="logo">VELOURA<span>COLLECTION</span></a>
+            <ul class="nav-links">
+                <li><a href="welcome.html">Home</a></li>
+                <li><a href="browse.html">Browse Collection</a></li>
+                <li><a href="exclusives.html" class="active">In-Store Exclusives</a></li>
+                <li><a href="contact.html">Boutique Location</a></li>
+            </ul>
+            <div style="display:flex; align-items:center;">
+                <a href="cart.html" class="nav-icon-link" aria-label="View cart">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" onclick="alert('Menu toggled (Demo only). Use navigation links above!')">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Title Header -->
+    <div class="container" style="padding-top: 48px; padding-bottom: 12px; text-align: center;">
+        <span class="section-subtitle">BOUTIQUE EXPERIENCES</span>
+        <h1 style="font-size: clamp(32px, 5vw, 44px); margin-bottom: 12px; font-family: var(--font-serif);">Exclusives & In-Store Events</h1>
+        <p style="color: var(--text-muted); font-size: 16px; max-width: 650px; margin: 0 auto;">We believe shopping for a great bag is more than a purchase &mdash; it's an experience. Join us for new-arrival previews hosted inside our St. John's boutique.</p>
+    </div>
+
+    <!-- Features Section of VIP Events -->
+    <main class="container section-padding" style="padding-top: 48px;">
+        <div class="feature-card-grid" style="margin-bottom: 64px;">
+            <!-- Event Card 1 -->
+            <article class="feature-card">
+                <div class="feature-card-img">
+                    <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=800&auto=format&fit=crop" alt="Coach and Michael Kors handbags displayed on a plain neutral background" loading="lazy">
+                </div>
+                <div class="feature-card-body">
+                    <span class="feature-card-tag">Upcoming Event • July 25</span>
+                    <h2 class="feature-card-title">New Arrivals Preview Evening</h2>
+                    <p class="feature-card-desc">Be the first to see and purchase our newest Coach and Michael Kors arrivals before they go online. Enjoy live local steelpan music and complimentary island cocktails while you browse.</p>
+                    <a href="contact.html" class="btn btn-dark" style="margin-top: auto; align-self: flex-start; padding: 10px 20px; font-size: 11px;">Rsvp In-Store Spot</a>
+                </div>
+            </article>
+
+            <!-- Event Card 2 -->
+            <article class="feature-card">
+                <div class="feature-card-img">
+                    <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=800&auto=format&fit=crop" alt="Leather handbag on a plain neutral background" loading="lazy">
+                </div>
+                <div class="feature-card-body">
+                    <span class="feature-card-tag">Complimentary Service • Weekly</span>
+                    <h2 class="feature-card-title">Leather Care Saturdays</h2>
+                    <p class="feature-card-desc">Bring any bag purchased from us to our Heritage Quay store on Saturdays for a complimentary leather conditioning and inspection, so it stays in great shape for years to come.</p>
+                    <a href="contact.html" class="btn btn-dark" style="margin-top: auto; align-self: flex-start; padding: 10px 20px; font-size: 11px;">Book a Slot</a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Velvet VIP Club Banner -->
+        <section class="vip-banner" aria-label="Velvet Club Loyalty Signup">
+            <div class="vip-content">
+                <span class="section-subtitle" style="color: var(--accent); margin-bottom: 12px; display: block;">THE VELVET CLUB</span>
+                <h2 class="vip-title">Join Antigua's Elite Style Circle</h2>
+                <p class="vip-desc">Gain pre-release access to new handbag arrivals, invitation-only boutique previews, and special local discounts available exclusively to our St. John's boutique community.</p>
+                
+                <form class="vip-form" onsubmit="event.preventDefault(); alert('Thank you for joining The Velvet Club! Exclusive Antigua event invites will arrive in your inbox soon.')">
+                    <input type="email" class="form-control" placeholder="Enter your email address" aria-label="Email address" required style="border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(255,255,255,0.05); color: #fff;">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>VELOURA</h3>
+                <p>Curating exceptional style in the heart of Antigua.</p>
+                <p><strong>Heritage Quay, St. John's, Antigua</strong></p>
+                <p>📞 Phone/WhatsApp: +1 (268) 773-9972</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="welcome.html">Home</a></li>
+                    <li><a href="browse.html">Browse Catalog</a></li>
+                    <li><a href="exclusives.html">In-Store Events</a></li>
+                    <li><a href="contact.html">Store Location</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Veloura Collection. All Rights Reserved. Designed to elevate local retail in Antigua & Barbuda.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script File -->
+    <script src="../script/main.js"></script>
+</body>
+</html>
